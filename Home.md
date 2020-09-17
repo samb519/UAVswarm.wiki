@@ -6,6 +6,6 @@
 > * Joseph Moran: https://github.com/samb519/UAVswarm/wiki/Joseph-Moran-Engineering-Notebook
 
 > **Table of Contents**
-> * How to install Unreal and AirSim to Windows: https://github.com/samb519/UAVswarm.wiki.git
+> * How to install Unreal and AirSim to Windows: https://github.com/samb519/UAVswarm/wiki/How-to-install-AirSim-and-Unreal-Engine-on-Windows-OS
 
 
