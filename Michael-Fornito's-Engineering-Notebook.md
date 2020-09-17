@@ -1,0 +1,10 @@
+# Week of September 7th
+1. Created backlog, sprint board, and vision project with the team
+2. Installed AirSim and Unreal on my computer, got it to work together
+
+# Week of September 14th
+1. Helping the team to install it on Windows, ensuring same version of Unity
+2. Created a wiki page for installing on Winwdows and this engineering notebook
+3. Began to work on the SRS
+4. Added gitignore to the GitHub repo to ignore unnecessary Unreal Engine files
+5. **Work in progress:** Getting the Unreal Project into GitHub
