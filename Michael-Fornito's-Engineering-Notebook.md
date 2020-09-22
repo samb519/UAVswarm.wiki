@@ -7,7 +7,7 @@
 2. Created a wiki page for installing on Winwdows and this engineering notebook
 3. Began to work on the SRS
 4. Added gitignore to the GitHub repo to ignore unnecessary Unreal Engine files
-5. **Work in progress:** Getting the Unreal Project into GitHub
+5. Getting the Unreal Project into GitHub
 
 # Week of September 7th
 1. Created backlog, sprint board, and vision project with the team
