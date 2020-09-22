@@ -1,3 +1,7 @@
+# Week of September 21th
+1. Finished getting AirSim project into Unreal 4.24.3 and into the git repo
+2. Begun working on SRS such as user interface requirements and user case models
+
 # Week of September 14th
 1. Helping the team to install it on Windows, ensuring same version of Unity
 2. Created a wiki page for installing on Winwdows and this engineering notebook
