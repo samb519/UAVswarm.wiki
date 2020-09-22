@@ -1,5 +1,10 @@
 **Engineering Notebook**
 
+9/22/2020
+* Read both papers
+* Working on SRS
+* Looking into setting up the Vision-Based Formation Control in Unreal Engine 4 - AirSim project
+
 9/17/2020
 * Got AirSim set up
 * Began working on SRS
