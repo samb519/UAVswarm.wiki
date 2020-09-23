@@ -13,6 +13,7 @@
 > * How to add environments to the Unreal project and **enable plugin dependencies for the project**: https://microsoft.github.io/AirSim/unreal_custenv/
 
 > **For more detailed:**
+> * Documentation from a team who did the same project in 2018: https://sites.google.com/view/kavehfathian/code/vision-based-formation-control-in-unreal-engine-4-airsim
 > * Documentation from Microsoft devs for AirSim to Unreal: https://microsoft.github.io/AirSim/build_windows/
 > * Here is a video rather than the documentation: https://www.youtube.com/watch?v=1oY8Qu5maQQ&feature=youtu.be
 
