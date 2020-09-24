@@ -16,4 +16,7 @@
 * Worked on System to be Produced section of SRS
 * Tried to get common project working 
 
+## **9/23/2020**
+* Finished up supporting documents section and assumptions section of SRS v1
+
 
