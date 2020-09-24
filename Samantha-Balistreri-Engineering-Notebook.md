@@ -1,5 +1,13 @@
 **Engineering Notebook**
 
+9/24/2020
+* SRS
+   * Acronyms
+   * Stakeholders
+   * Event Table
+   * Resource Requirements
+   * Security Requirements
+
 9/22/2020
 * Read both papers
 * Working on SRS
