@@ -1,6 +1,6 @@
 **9/24/2020**
 ***
-* Working on SRS
+* Working on SRS - Functional requirements and Document requirements
 * Finished Installing Unreal and Airsim
 * Working on opening each others projects and resolving errors
 
