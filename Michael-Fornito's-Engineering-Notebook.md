@@ -1,10 +1,15 @@
+# Week of September 28th
+1. Had a meeting with Professor Akbas, discussed interface requirements more (would like to have plos/graphs of the data and have the user select the distribution of the drones)
+> **Problem - Build Issue on GitHub Repo**
+> > Currently everyone's project is working independent but not working in the GitHub repository. As of now we have no solution other than it seems to be a compilation issue. _So far it works through Google Drive which means the problem is gitignore_
+
 # Week of September 21th
 1. Finished getting AirSim project into Unreal 4.24.3 and into the git repo
 2. Begun working on SRS such as user interface requirements and user case models
 3. Modified the Windows Build WIKI to include a link of the instructions from previous team in 2018
 
 # Week of September 14th
-1. Helping the team to install it on Windows, ensuring same version of Unity
+1. Helping the team to install it on Windows, ensuring same version of Unreal
 2. Created a wiki page for installing on Winwdows and this engineering notebook
 3. Began to work on the SRS
 4. Added gitignore to the GitHub repo to ignore unnecessary Unreal Engine files
