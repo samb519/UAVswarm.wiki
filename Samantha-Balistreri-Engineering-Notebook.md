@@ -1,5 +1,11 @@
 **Engineering Notebook**
 
+9/29/2020
+* Met with Dr. Akbas to address final questions on requirements
+* Sucessful set up and ran the general project
+* Began setting up and building the code from the project Dr. Akbas provided
+   * Ran sucessfully but finishing set up
+
 9/24/2020
 * SRS
    * Acronyms
