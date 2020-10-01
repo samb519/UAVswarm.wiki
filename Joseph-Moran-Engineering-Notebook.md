@@ -19,4 +19,16 @@
 ## **9/23/2020**
 * Finished up supporting documents section and assumptions section of SRS v1
 
+## **9/28/2020**
+* Had team meeting with customer to go over some more specific design requirements and scope stuff
+* Worked on getting everyone on the team set up with airsim
 
+## **9/29/2020**
+* created a project in unreal that Michael and I were both able to access
+
+## **9/30/2020**
+* made data exchange diagram for sdd
+* finished purpose and scope section of sdd
+
+## **10/1/2020**
+* finished future contingencies section of sdd
