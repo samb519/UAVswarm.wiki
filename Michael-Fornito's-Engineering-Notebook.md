@@ -1,7 +1,9 @@
 # Week of September 28th
 1. Had a meeting with Professor Akbas, discussed interface requirements more (would like to have plos/graphs of the data and have the user select the distribution of the drones)
+2. Worked on the user-interface wire-frames (Section 3.1 and 3.2) on the SDD, and fixed formatting throughout the report
 > **Problem - Build Issue on GitHub Repo**
 > > Currently everyone's project is working independent but not working in the GitHub repository. As of now we have no solution other than it seems to be a compilation issue. _So far it works through Google Drive which means the problem is gitignore_
+
 
 # Week of September 21th
 1. Finished getting AirSim project into Unreal 4.24.3 and into the git repo
