@@ -1,5 +1,10 @@
 **Engineering Notebook**
 
+10/6/2020
+* Began working on user interface
+   * Based on diagram in SDD
+* Learning about creating user interfaces in unreal engine
+
 9/29/2020
 * Met with Dr. Akbas to address final questions on requirements
 * Sucessful set up and ran the general project
