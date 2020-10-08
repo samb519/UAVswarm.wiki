@@ -1,3 +1,23 @@
+**10/08/2020**
+***
+*  Working image processing
+
+**10/06/2020**
+***
+* Sprint 2 planning part 2 
+* Working on image processing research
+
+**10/01/2020**
+***
+* Sprint 1 demo
+* Sprint 2 planning part 1
+
+**9/29/2020**
+***
+* Created presentation for sprint demo
+* Worked on SDD
+* Git-ignore troubleshooting with Michael
+
 **9/24/2020**
 ***
 * Working on SRS - Functional requirements and Document requirements
