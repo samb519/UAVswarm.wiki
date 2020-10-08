@@ -1,5 +1,10 @@
 **Engineering Notebook**
 
+10/8/2020
+* Continued working on user interface
+* Learned how to add images to buttons
+* Edited level blueprint so user interface is always up
+
 10/6/2020
 * Began working on user interface
    * Based on diagram in SDD
