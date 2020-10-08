@@ -3,6 +3,7 @@
 10/6/2020
 * Began working on user interface
    * Based on diagram in SDD
+* Edited settings file to remove unneccesary display items
 * Learning about creating user interfaces in unreal engine
 
 9/29/2020
