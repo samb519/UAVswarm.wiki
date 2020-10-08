@@ -25,3 +25,9 @@
 
 ## 9/29/2020
 * Attempted to finish Unreal install, completely halted because of pass through virtual box graphics drivers not supporting DX11 entirely
+
+## 10/4/2020
+* Reread papers regarding virtual forces to prepare to write pseudocode for the virtual force flight controller
+
+## 10/7/2020
+* Wrote pseudocode for the virtual force flight controller and passed it off to Will Edwards
