@@ -7,7 +7,7 @@
 >  **Team Problems Solved**
 > > 1. Finally convinced the team to start making branches, now we are ready to code!
 > > 2. Discussed weekly mergers, agreed for Tuesdays, _Will made a dev branch_
-q
+
 > **Code Progress**
 > > 1. Modified the tasks: made UI interface an epic and began to create more detailed tasks such as the btns needed for input, save directory, and warning messages
 > > 2. Began to work on adding UI input parameter btns and cleaning the interface, made a _UI Input Parameter branch_
