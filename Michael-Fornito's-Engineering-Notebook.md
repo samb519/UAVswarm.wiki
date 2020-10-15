@@ -1,3 +1,20 @@
+# Week of October 12th
+> **Team Problems**
+> > 1. I am trying to push the team to make branches but the team has failed to make branches which is slowing down my progress to begin working on code
+> > 2. I began to watch YouTube videos in the meantime to have a better understanding of the UI development; however, I still need to figure out what task I want to do without causing merge conflicts with Sam since she is also working on the UI.
+> > 3. Currently we have one branch and its the master branch, updates are being made without team awareness and it's not being recorded properly on the board
+
+# Week of October 5th
+> **Fixed - Build Issue from Week of Sept 28th** 
+>>  Allowing .dylib, .obj, .lib into the repo and ignoring files such as .ini and .log Therefore, everyone's shared project now work
+
+> **Importing World Problem**
+> > The world map with the mountains is too large for GitHub and ignoring the files weren't working because those files were needed. 
+
+> **Solution to the World Problem** 
+> > I worked with Sam to have the map manually imported onto my local computer and be ignored for the repo. Therefore, if you want the map the developers will need to manually import it rather than pulling it in from GitHub.
+ 
+
 # Week of September 28th
 1. Had a meeting with Professor Akbas, discussed interface requirements more (would like to have plos/graphs of the data and have the user select the distribution of the drones)
 2. Worked on the user-interface wire-frames (Section 3.1 and 3.2) on the SDD, and fixed formatting throughout the report
