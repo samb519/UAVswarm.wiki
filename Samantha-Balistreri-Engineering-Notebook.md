@@ -1,5 +1,10 @@
 **Engineering Notebook**
 
+10/15/2020
+* Finished basic user interface
+* Editing settings file to spawn multiple drones
+* Working on developing code to handle user choosing the swarm size
+
 10/8/2020
 * Continued working on user interface
 * Learned how to add images to buttons
