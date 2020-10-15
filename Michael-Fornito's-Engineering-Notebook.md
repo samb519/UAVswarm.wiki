@@ -4,6 +4,14 @@
 > > 2. I began to watch YouTube videos in the meantime to have a better understanding of the UI development; however, I still need to figure out what task I want to do without causing merge conflicts with Sam since she is also working on the UI. https://www.youtube.com/playlist?list=PLL0cLF8gjBprIHm0yo-Vj9oBwi2-gAIEd
 > > 3. Currently we have one branch and its the master branch, updates are being made without team awareness and it's not being recorded properly on the board
 
+>  **Team Problems Solved**
+> > 1. Finally convinced the team to start making branches, now we are ready to code!
+
+> **Code Progress**
+> > 1. Modified the tasks: made UI interface an epic and began to create more detailed tasks such as the btns needed for input, save directory, and warning messages
+> > 2. Began to work on adding UI input parameter btns and cleaning the interface
+
+
 # Week of October 5th
 > **Fixed - Build Issue from Week of Sept 28th** 
 >>  Allowing .dylib, .obj, .lib into the repo and ignoring files such as .ini and .log Therefore, everyone's shared project now work
