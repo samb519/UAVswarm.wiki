@@ -1,6 +1,16 @@
+**10/15/2020**
+***
+* Planning on testing camera functionality
+* Integration with the rest of drone formation code 
+
+**10/13/2020**
+***
+* Wrote camera functionality code with Joe
+
 **10/08/2020**
 ***
-*  Working image processing
+* Research image processing
+* Research Airsim camera functionality
 
 **10/06/2020**
 ***
