@@ -31,3 +31,15 @@
 
 ## 10/7/2020
 * Wrote pseudocode for the virtual force flight controller and passed it off to Will Edwards
+
+## 10/10/2020
+* Reread papers regarding the absolute positioning flight controller preparing to write pseudocode and derivation
+
+## 10/13/2020
+* Began pseudocode based on initial derivation for the absolute positioning flight controller
+
+## 10/15/2020
+* Continued math derivations for the absolute positioning controller
+
+## 10/20/2020
+* Created UML diagram for the design of the simulation
