@@ -32,3 +32,24 @@
 
 ## **10/1/2020**
 * finished future contingencies section of sdd
+
+## **10/6/2020**
+* New Sprint kicked off
+* Started working on assigned task which was image processing
+* Did some research on image stuff and started get some code written
+
+## **10/08/2020**
+* Continued working on image processing
+* Started writing code that would find the relative distance of drone using camera focal point
+
+## **10/13/2020**
+* Finished focal point part of code 
+* Started working on a way to put a marker on the drone that is captured in the image
+
+## **10/15/2020**
+* ran into issues with marker still working on that
+
+## **10/20/2020**
+* Figured out how to access the camera on the drones and take a picture from whichever camera on the drone
+* uploaded code to GitHub
+* connect python to unreal so testing can be set up
