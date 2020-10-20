@@ -1,5 +1,9 @@
 **Engineering Notebook**
 
+10/20/2020
+* Supporting Micheal with UI
+* Implementing code to spawn specific number of drones based on user selection
+
 10/15/2020
 * Finished basic user interface
 * Editing settings file to spawn multiple drones
