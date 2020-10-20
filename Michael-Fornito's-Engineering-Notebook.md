@@ -1,3 +1,8 @@
+# Week of October 20th
+1. Worked on adding elements to the UI such as the slider for the drone distribution, log terminal, log button, and cleaned up the drop down buttons
+>>**Compile Issues with UI**
+>> 1. UI is not showing up when executed, Sam is currently helping me
+
 # Week of October 12th
 > **Team Problems**
 > > 1. I am trying to push the team to make branches but the team has failed to make branches which is slowing down my progress to begin working on code
