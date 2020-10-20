@@ -18,7 +18,7 @@
 
 > **Code Progress**
 > > 1. Modified the tasks: made UI interface an epic and began to create more detailed tasks such as the btns needed for input, save directory, and warning messages
-> > 2. Began to work on adding UI input parameter btns and cleaning the interface, made a _UI Input Parameter branch_
+> > 2. Made a _UI Input Parameter branch_
 
 
 # Week of October 5th
