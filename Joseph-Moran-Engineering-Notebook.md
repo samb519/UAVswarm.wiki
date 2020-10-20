@@ -50,5 +50,6 @@
 * ran into issues with marker still working on that
 
 ## **10/20/2020**
+* Still working on getting image processing to recognize drone shape 
 * Worked with Daniela on initializing drone camera and getting images from them. 
 * Need to work on connecting python to unreal so testing can be set up so we can start testing image processing 
