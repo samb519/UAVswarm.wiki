@@ -50,6 +50,5 @@
 * ran into issues with marker still working on that
 
 ## **10/20/2020**
-* Figured out how to access the camera on the drones and take a picture from whichever camera on the drone
-* uploaded code to GitHub
-* connect python to unreal so testing can be set up
+* Worked with Daniela on initializing drone camera and getting images from them. 
+* Need to work on connecting python to unreal so testing can be set up so we can start testing image processing 
