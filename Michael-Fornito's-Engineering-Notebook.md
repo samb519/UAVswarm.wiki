@@ -8,9 +8,9 @@
 
 # Week of October 12th
 > **Team Problems**
-> > 1. I am trying to push the team to make branches but the team has failed to make branches which is slowing down my progress to begin working on code
-> > 2. I began to watch YouTube videos in the meantime to have a better understanding of the UI development; however, I still need to figure out what task I want to do without causing merge conflicts with Sam since she is also working on the UI. https://www.youtube.com/playlist?list=PLL0cLF8gjBprIHm0yo-Vj9oBwi2-gAIEd
-> > 3. Currently we have one branch and its the master branch, updates are being made without team awareness and it's not being recorded properly on the board
+> > 1. Team is slow to make branches which is slowing down progress to begin working on code
+> > 2. I began to watch YouTube videos in the meantime to have a better understanding of the UI development; however, I still need to figure out what tasks I want to do without causing merge conflicts with Sam since she is also working on the UI. https://www.youtube.com/playlist?list=PLL0cLF8gjBprIHm0yo-Vj9oBwi2-gAIEd
+> > 3. Currently we have one branch and its the master branch
 
 >  **Team Problems Solved**
 > > 1. Finally convinced the team to start making branches, now we are ready to code!
