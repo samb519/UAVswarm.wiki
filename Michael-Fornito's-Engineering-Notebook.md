@@ -7,10 +7,10 @@
 >> 1. Sam helped me: Connect the (Event Begin Play) to (Create UI widget, set the class of the UI Widget to UI) then split the variable of the return variable which creates (Set) then connect (Set) to (Add to ViewPort)
 
 # Week of October 12th
+1. I began to watch YouTube videos in the meantime to have a better understanding of the UI development; however, I still need to figure out what tasks I want to do without causing merge conflicts with Sam since she is also working on the UI. https://www.youtube.com/playlist?list=PLL0cLF8gjBprIHm0yo-Vj9oBwi2-gAIEd
 > **Team Problems**
 > > 1. Team is slow to make branches which is slowing down progress to begin working on code
-> > 2. I began to watch YouTube videos in the meantime to have a better understanding of the UI development; however, I still need to figure out what tasks I want to do without causing merge conflicts with Sam since she is also working on the UI. https://www.youtube.com/playlist?list=PLL0cLF8gjBprIHm0yo-Vj9oBwi2-gAIEd
-> > 3. Currently we have one branch and its the master branch
+> > 2. Currently we have one branch and its the master branch
 
 >  **Team Problems Solved**
 > > 1. Finally convinced the team to start making branches, now we are ready to code!
