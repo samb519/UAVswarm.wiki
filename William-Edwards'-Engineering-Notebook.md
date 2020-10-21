@@ -5,7 +5,7 @@
 
 10/14/2020
 * Worked on integrating Python code with Unreal Engine
-* Attempted Python Editor plugin
+* Attempted Python editor plugin
 
 10/12/2020
 * Continued work on Takeoff file
