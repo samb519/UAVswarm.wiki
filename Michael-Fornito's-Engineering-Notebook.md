@@ -1,5 +1,10 @@
 # Week of October 20th
->*Code Progress**
+>**Stand-up**
+>> 1. Discuss how we want to connect the front-end with the back-end
+>> 2. What do we want for the Demo
+>> 3. Any API references that show how to connect C++ AirSim code into Unreal, such as: the built in pause and play
+
+>**Code Progress**
 >> 1. Worked on adding elements to the UI such as the slider for the drone distribution, log terminal, log button, and cleaned up the drop down buttons
 
 >**Issues with UI**
