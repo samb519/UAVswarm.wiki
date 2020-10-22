@@ -19,7 +19,7 @@
 > > 1. Team is slow to make branches which is slowing down progress to begin working on code
 > > 2. Currently we have one branch and its the master branch
 
->  **Team Problems Solved**
+>  **Stand-up: Team Problems Solved**
 > > 1. Finally convinced the team to start making branches, now we are ready to code!
 > > 2. Discussed weekly mergers, agreed for Tuesdays, _Will made a dev branch_
 
