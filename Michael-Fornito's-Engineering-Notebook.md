@@ -1,9 +1,11 @@
 # Week of October 20th
-1. Worked on adding elements to the UI such as the slider for the drone distribution, log terminal, log button, and cleaned up the drop down buttons
->>**Issues with UI**
+>*Code Progress**
+>> 1. Worked on adding elements to the UI such as the slider for the drone distribution, log terminal, log button, and cleaned up the drop down buttons
+
+>**Issues with UI**
 >> 1. UI is not showing up when executed, Sam is currently helping me
 
->>**Fixed UI Issues**
+>**Fixed UI Issues**
 >> 1. Sam helped me: Connect the (Event Begin Play) to (Create UI widget, set the class of the UI Widget to UI) then split the variable of the return variable which creates (Set) then connect (Set) to (Add to ViewPort)
 
 # Week of October 12th
