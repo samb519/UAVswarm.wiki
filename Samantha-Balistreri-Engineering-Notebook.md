@@ -1,5 +1,12 @@
 **Engineering Notebook**
 
+10/22/2020
+* Continuing to look into spawning drones
+   * Issues with getting C++ code running
+   * Looking into other ways to implemement the functionality
+      * EX: Unreal games that let you choose how many players
+   * Preparing contingency plan for sprint demo
+
 10/20/2020
 * Supporting Micheal with UI
 * Implementing code to spawn specific number of drones based on user selection
