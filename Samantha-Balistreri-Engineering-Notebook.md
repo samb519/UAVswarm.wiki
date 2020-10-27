@@ -1,5 +1,11 @@
 **Engineering Notebook**
 
+10/27/2020
+* Supporting team members where necessary
+* Preparing team for sprint 2 demo
+* Creating sprint demo slide deck
+* Making plan for product demo video
+
 10/22/2020
 * Continuing to look into spawning drones
    * Issues with getting C++ code running
