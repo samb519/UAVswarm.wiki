@@ -1,3 +1,13 @@
+10/27/2020
+* AirSim code
+* Group meeting to create presentation
+
+10/26/2020
+* Group meeting to discuss progress and plan for end of Sprint 2
+
+10/22/2020
+* Wrote AirSim code with in line debugging (AirSim integration not working on my Linux machine)
+
 10/18/2020
 * Continued attempting to integrate AirSim API code with Unreal Engine
 * Set up version control structure
