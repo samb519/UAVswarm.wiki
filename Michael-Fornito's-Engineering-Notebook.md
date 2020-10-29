@@ -1,7 +1,7 @@
 # Week of October 26th
 > 1. Worked on the video for the demo
 > 2. Worked on python code to modify the settings.json, connected python plugin to unreal, and got Joe's image-processing link with my code for the terminal inputs 
-> 3. Worked on SRS and SDD (I fixed the event table, Use Case Diagram Sections, Fault Tolerance for Terminal Inputs for Quality Assurance, and User Requirements
+> 3. Worked on SRS and SDD (I fixed the event table, Use Case Diagram Sections, Fault Tolerance for Terminal Inputs for Quality Assurance, and User Requirements)
 
 # Week of October 20th
 >**Stand-up**
