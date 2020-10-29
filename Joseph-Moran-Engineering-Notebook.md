@@ -53,3 +53,17 @@
 * Still working on getting image processing to recognize drone shape 
 * Worked with Daniela on initializing drone camera and getting images from them. 
 * Need to work on connecting python to unreal so testing can be set up so we can start testing image processing 
+
+## **10/22/2020**
+* Stepped back from image processing task to focus on getting python connected to unreal and airsim
+* connected python to airsim API
+* need to work on connecting python to unreal to control drones
+
+## **10/27/2020**
+* Successfully able to control drone with python through airsim and unreal engine
+* Continued work on image processing
+* need to continue with image processing and get ready for thursday demo
+
+## **10/29/2020**
+* Continued work on image processing and filled in sections of SDD
+* Need to get prepared for final sprint over the weekend and get ready to work on integrating the image processing with the algorithim
