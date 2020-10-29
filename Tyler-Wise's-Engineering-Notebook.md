@@ -43,3 +43,20 @@
 
 ## 10/20/2020
 * Created UML diagram for the design of the simulation
+
+## 10/22/2020
+* Worked with Sam to trace down how drones are spawned as part of the initialization to try to replicate it
+* Worked on revised plan to present to Akbas
+
+##10/23/2020
+* Presented revised deliverable plan to Akbas. He approved of changing to having the highly extensible simulation with supporting documentation being priority over a singular working simulation
+
+##10/25/2020
+* Worked on updating UML diagram to reflect changes in congruence with conversation with Akbas
+
+##10/27/2020
+* Created updated Data Flow Diagram for inclusion into SDS
+
+##10/28/2020
+* Made sure all new diagrams were included in SDS
+* Worked on SRS and SDS
