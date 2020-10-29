@@ -1,5 +1,9 @@
+10/28/2020
+* AirSim API diagram added to SDD
+
 10/27/2020
 * AirSim code
+* Pushed skeleton AirSim files to dev (algorithm needs to be added in next sprint)
 * Group meeting to create presentation
 
 10/26/2020
