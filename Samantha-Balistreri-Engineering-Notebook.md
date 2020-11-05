@@ -1,5 +1,14 @@
 **Engineering Notebook**
 
+11/5/2020
+* Developing plan for swarm missions 
+
+11/3/2020
+* Closing out Sprint 2
+* Planning for Sprint 3
+    * Creating new tasks
+    * Reprioritizing
+
 10/27/2020
 * Supporting team members where necessary
 * Preparing team for sprint 2 demo
