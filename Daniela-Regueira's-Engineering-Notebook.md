@@ -1,11 +1,24 @@
+**10/27/2020**
+***
+* 
+
+**10/22/2020**
+***
+* Made some changes to image processing code with Joe so camera reads ground
+
+**10/20/2020**
+***
+* Researched more advanced topics on image processing
+
 **10/15/2020**
 ***
-* Planning on testing camera functionality
+* Planning on how to test camera functionality
+* Talked about requirements of image processing 
 * Integration with the rest of drone formation code 
 
 **10/13/2020**
 ***
-* Wrote camera functionality code with Joe
+* Wrote basic camera functionality code with Joe
 
 **10/08/2020**
 ***
