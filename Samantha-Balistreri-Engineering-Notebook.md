@@ -1,7 +1,13 @@
 **Engineering Notebook**
 
+11/12/2020
+* Created and began developing a user manual
+
+11/10/2020
+* Continued developing swarm mission
+
 11/5/2020
-* Developing plan for swarm missions 
+* Developing plan for swarm mission
 
 11/3/2020
 * Closing out Sprint 2
