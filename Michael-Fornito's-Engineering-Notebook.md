@@ -1,7 +1,20 @@
+# Week of November 9th
+1. Communicated with parameter inputs, reviewed my warning messages code 
+2. Added to the settings.json and User I/O for distribution size
+3. Working with Will to get info, vehicle info, passed to the back-end for the swarm
+> **Stand-up:**
+>> Discussed what information needs to be passed between the front-end and back-end
+
+# Week of November 2nd
+1. Coded the warning messages for incorrect user input
+2. Revised the test case pairing for the test document
+> **Stand-up:**
+>> Discussed what tasks we were going to do: Warning messages, UI terminal inputs, helping merge the code between the front-end with back-end, and maybe the log file
+
 # Week of October 26th
 1. Worked on the video for the demo
 2. Worked on SRS and SDD (I fixed the event table, Use Case Diagram Sections, Fault Tolerance for Terminal Inputs for Quality Assurance, and User Requirements)
-> **Code Progress**
+>**Code Progress**
 >> Worked on python code to modify the settings.json, connected python plugin to unreal, and got Joe's image-processing link with my code for the terminal inputs 
 
 
