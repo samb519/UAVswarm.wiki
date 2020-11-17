@@ -60,3 +60,7 @@
 ## 10/28/2020
 * Made sure all new diagrams were included in SDS
 * Worked on SRS and SDS
+
+## 11/8/2020
+* Completed the V1 test plan
+* Updated SRS to match the test plan
