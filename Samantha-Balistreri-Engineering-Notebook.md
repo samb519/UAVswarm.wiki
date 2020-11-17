@@ -1,5 +1,9 @@
 **Engineering Notebook**
 
+11/17/2020
+* Began working on fixing awkward camera angle issue
+* Continued working on user manual
+
 11/12/2020
 * Created and began developing a user manual
 
