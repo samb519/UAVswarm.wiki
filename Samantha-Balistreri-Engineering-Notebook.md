@@ -1,5 +1,10 @@
 **Engineering Notebook**
 
+11/19/2020
+* Working on camera angle issue
+    * I know default and options but none of them are really what we are looking for
+    * Still doing research but view vs camera is muddying search results
+
 11/17/2020
 * Began working on fixing awkward camera angle issue
 * Continued working on user manual
