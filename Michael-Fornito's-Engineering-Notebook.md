@@ -1,3 +1,14 @@
+# Week of November 24th
+1. Discussed 1 on 1 with Akkbas about the test cases for the UI and additional output data such as plots of the swarm location
+2. So I created a new branch that handles output stuff. What I will need is the current drone's name and its position for every time it moves in the swarm. Its handled as a dictionary and that dictionary is converted to a dataframe. The dataframe is all set up, outputting the data to csv is done, and it plots.
+> **Stand-up:**
+>>
+
+# Week of November 16th
+1. Worked on test cases for the UI
+> **Stand-up:**
+>> Discussed that we will need a meeting with Akkbas and what more needs to be done with the Swarm
+
 # Week of November 9th
 1. Communicated with parameter inputs, reviewed my warning messages code 
 2. Added to the settings.json and User I/O for distribution size
