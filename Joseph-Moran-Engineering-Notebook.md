@@ -67,3 +67,32 @@
 ## **10/29/2020**
 * Continued work on image processing and filled in sections of SDD
 * Need to get prepared for final sprint over the weekend and get ready to work on integrating the image processing with the algorithim
+
+## **11/03/2020**
+* prepared for new sprint and took on image processing tasks that werent done in last sprint
+* Successfully able to put markers on greatest contour, need to work on getting accuracy of camera
+
+## **11/05/2020**
+* Still working on getting the drone cameras to take pictures of what they need
+* Was able to find the correct focal length of the cameras and get an accurate distance of the camera to the contour
+
+## **11/10/2020**
+* Struggling with camera accuracy, asked teammates for assistance on this task
+* Started working on get x and y position vectors from the images and the distance that is calculated
+
+## **11/12/2020**
+* Had a busy week wasn't able to do much between last class, work on camera accuracy and x,y position vecotrs is still in progress
+
+## **11/17/2020**
+* Started working on integrating the image processing with the algorithm, just waiting for the algorithm to be fully implemented 
+* Continued work on position vectors and camera accurracy
+
+## **11/19/2020**
+* looked into different methods to try and get cameras on drones to dynamically change, trying to implement that and see if it works
+* Still struggling with position vectors and waiting for algorithm to be finished
+
+## **11/24/2020**
+* Discussed long terms goals with team and talked about a hard cutoff date for work
+* Also started to work out what tasks were going to be pushed till next semester
+
+
