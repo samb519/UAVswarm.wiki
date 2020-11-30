@@ -1,10 +1,46 @@
+**11/24/2020**
+***
+* Spoke with team about problems with image processing. Plan for Zoom meetings over break have been put in place 
+
+**11/19/2020**
+***
+* Still struggling with camera bug. Tried to change camera to dynamically change.
+
+**11/17/2020**
+***
+* Worked on image processing test document
+
+**11/12/2020**
+***
+* Major bug with position vector being sent to main drone possible issues with multiple drones
+
+**11/10/2020**
+***
+* Working on calculating position vector and sending it to main drone
+* Integrating Drone Swarm algorithm and Image processing algorithm
+
+**11/05/2020**
+***
+* Tested cameras taking pictures and test was successful
+
+**11/03/2020**
+***
+* Helped Joe get the contours working
+* Need to work on camera accuracy and find focal length
+
+**10/29/2020**
+***
+* Slight change in scope of project for UI
+* Position vector has to be sent to main drone researched this
+
 **10/27/2020**
 ***
-* 
+* Worked on updates to SDD
+* Drone is now controlled through python code 
 
 **10/22/2020**
 ***
-* Made some changes to image processing code with Joe so camera reads ground
+* Made some changes to initialization of camera in image processing code
 
 **10/20/2020**
 ***
@@ -14,7 +50,6 @@
 ***
 * Planning on how to test camera functionality
 * Talked about requirements of image processing 
-* Integration with the rest of drone formation code 
 
 **10/13/2020**
 ***
