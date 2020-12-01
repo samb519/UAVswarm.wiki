@@ -95,4 +95,9 @@
 * Discussed long terms goals with team and talked about a hard cutoff date for work
 * Also started to work out what tasks were going to be pushed till next semester
 
+## **11/30/2020**
+* Finished camera accuracy issue, all drones should be able to find a countour now
+* Cleaned up SRS for final version
+* Need to integrate code with will
+
 
