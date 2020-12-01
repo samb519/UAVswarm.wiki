@@ -1,3 +1,46 @@
+11/30/2020
+* Master drone modifications
+
+11/28/2020
+* Finalizing airsim modules connectivity
+
+11/25/2020
+* Drone component version two
+* Absolute control work
+
+11/20/2020
+* Absolute control algorithm work
+
+11/18/2020
+* Absolute position algorithm version one
+* Abstract control research
+
+11/15/2020
+* Updates to Master Drone
+* Absolute position algorithm started
+
+11/15/2020
+* Force control algorithm version one
+
+11/11/2020
+* Force control algorithm
+* More research on algorithm options
+
+11/10/2020
+* Force control algorithm work
+* Drone component version 1
+
+11/05/2020
+* Master Drone file first version
+* Drone component work
+
+11/02/2020
+* Master Drone progress
+* Drone component started
+
+10/30/2020
+* Master Drone file implementation
+
 10/28/2020
 * AirSim API diagram added to SDD
 
