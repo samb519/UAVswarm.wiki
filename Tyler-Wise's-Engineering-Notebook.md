@@ -65,10 +65,13 @@
 * Completed the V1 test plan
 * Updated SRS to match the test plan
 
+## 11/10/2020
+* Clarified algorithm and UML with Will
+
 ## 11/17/2020
 * Began updates to the test plan
 
-## 11/23/2020
+## 11/24/2020
 * Worked on updates to test plan
 
 ## 11/29/2020
