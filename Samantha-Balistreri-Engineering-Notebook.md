@@ -2,6 +2,7 @@
 
 11/30/2020
 * Cleaning up all documentation
+* Cleaning up scrum board
 * Preparing for sprint demo
 
 11/19/2020
