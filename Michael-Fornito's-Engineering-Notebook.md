@@ -1,7 +1,7 @@
 # Week of November 30th
 > **Stand-up:**
->> Worked together on the SRS, SDD, and Test Play
->> Set up more meetings throughout the week (Tuesday and Thursday)
+>1. Worked together on the SRS, SDD, and Test Plan
+>2. Set up more meetings throughout the week (Tuesday and Thursday)
 
 # Week of November 24th
 1. Discussed 1 on 1 with Akkbas about the test cases for the UI and additional output data such as plots of the swarm location
