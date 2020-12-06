@@ -1,5 +1,9 @@
 **Engineering Notebook**
 
+12/5/2020
+* Created sprint 3 demo slides
+* Working on user manual
+
 11/30/2020
 * Cleaning up all documentation
 * Cleaning up scrum board
