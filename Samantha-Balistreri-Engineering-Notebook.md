@@ -1,5 +1,8 @@
 **Engineering Notebook**
 
+12/6/2020
+* Group integration efforts
+
 12/5/2020
 * Created sprint 3 demo slides
 * Working on user manual
