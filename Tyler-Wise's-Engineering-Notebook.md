@@ -81,3 +81,15 @@
 * Updated test plan
 * Updates SRS
 * Updated SDS
+
+## 12/5/2020
+* Worked on integration and redoing swarm algorithm
+
+## 12/6/2020
+* Worked on integration and redoing swarm algorithm
+
+## 12/7/2020
+* Worked on integration and redoing swarm algorithm
+
+## 12/8/2020
+* Finished integration and redoing swarm algorithm
