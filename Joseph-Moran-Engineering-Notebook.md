@@ -100,4 +100,7 @@
 * Cleaned up SRS for final version
 * Need to integrate code with will
 
+##**11/6/2020**##
+* worked with group to finish slide and finish integrating system
+
 
