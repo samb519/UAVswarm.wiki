@@ -1,3 +1,12 @@
+12/07/2020
+* Presentation completion, final numbers adjustment with team
+
+12/06/2020
+* Algorithm modification meeting with team
+
+12/04/2020
+* Final touchups and team meetings
+
 11/30/2020
 * Master drone modifications
 
